@@ -2,3 +2,7 @@ __pycache__/
 *.py[cod]
 .venv/
 .ipynb_checkpoints/
+
+# Тестовые данные для домашнего задания 6
+hw6/sales_sample.csv
+hw6/sales_big.csv
